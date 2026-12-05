@@ -1,0 +1,28 @@
+{
+  "050_medium": {
+    "total": 20,
+    "greedy_feasible": 0,
+    "greedy_failure_rate_percent": 100.0,
+    "greedy_average_cost": null,
+    "greedy_average_gap_percent": null,
+    "greedy_average_cpu_seconds": 0.0002,
+    "csp_feasible": 20,
+    "csp_failure_rate_percent": 0.0,
+    "csp_average_cost": 1401.69,
+    "csp_average_gap_percent": 12.68,
+    "csp_average_cpu_seconds": 0.0109
+  },
+  "050_hard": {
+    "total": 20,
+    "greedy_feasible": 6,
+    "greedy_failure_rate_percent": 70.0,
+    "greedy_average_cost": 1347.14,
+    "greedy_average_gap_percent": 8.97,
+    "greedy_average_cpu_seconds": 0.0002,
+    "csp_feasible": 20,
+    "csp_failure_rate_percent": 0.0,
+    "csp_average_cost": 1396.07,
+    "csp_average_gap_percent": 9.18,
+    "csp_average_cpu_seconds": 0.0011
+  }
+}
